@@ -19,7 +19,7 @@ export const routes: Routes = [
   {
     path: '',
     component: LayoutComponent,
-    canActivate: [AuthGuard],
+    // canActivate: [AuthGuard],
     children: [
       { path: '', redirectTo: 'pos', pathMatch: 'full' },
       { path: 'pos', component: PosComponent },
