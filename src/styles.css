@@ -16,10 +16,14 @@
   background: #64748b;
 }
 
+@theme {
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
 /* POS-specific overrides */
 body {
   overflow: hidden;
-  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 
 /* Hide default angular material for clean tailwind look */
